@@ -1,0 +1,31 @@
+#smartphones-img {
+  background: url("../assets/illustration.svg") no-repeat top/cover;
+  margin-top: 5rem;
+}
+
+section {
+  & header {
+    & strong {
+      display: block;
+      font: var(--fw-md) var(--fs-sm) / 100% var(--ff-sans);
+      color: var(--brand-color-primary);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    & h2 {
+      margin-top: 0.5rem;
+    }
+  }
+
+  & p {
+    color: var(--text-color-secondary);
+    margin-top: 0.5rem;
+  }
+}
+
+@media (width >= 80em) {
+  #smartphones-img {
+    display: none;
+  }
+}

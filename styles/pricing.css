@@ -1,0 +1,125 @@
+#pricing {
+  --fs-price: 2rem;
+
+  & header {
+    text-align: center;
+
+    & strong {
+      letter-spacing: 0.08em;
+    }
+  }
+
+  & .cards {
+    margin-top: 2rem;
+
+    & .card {
+      & p {
+        margin-top: 0.25rem;
+      }
+
+      & zin-pricing {
+        display: block;
+        padding-block: 1.5rem;
+        font: var(--fw-bold) var(--fs-price) / 1.2 var(--ff-sans);
+      }
+
+      & zin-pricing small {
+        font: var(--fw-base) var(--fs-base) / 1.2 var(--ff-sans);
+        color: var(--text-color-secondary);
+      }
+
+      & a {
+        width: 100%;
+      }
+
+      & .separator {
+        height: 1px;
+        margin-block: 2rem;
+        background: linear-gradient(
+          90deg,
+          var(--surface-color) 0%,
+          var(--text-color-secondary) 50%,
+          var(--surface-color) 100%
+        );
+      }
+
+      & li {
+        color: var(--text-color-secondary);
+        background: url("../assets/icons/Check.svg") no-repeat;
+        padding-left: 2rem;
+      }
+
+      & ul + small {
+        display: block;
+        margin-top: 1.5rem;
+        color: var(--text-color-secondary);
+        font: var(--fw-base) var(--fs-sm) / 1.2 var(--ff-sans);
+      }
+    }
+
+    & .premium {
+      position: relative;
+      & .card {
+        padding-top: 4.5rem;
+        & > span {
+          position: absolute;
+          top: 0;
+          left: 0;
+          background: linear-gradient(
+            90deg,
+            var(--brand-color-secondary) 0%,
+            var(--brand-color-primary) 100%
+          );
+          color: var(--bg-color);
+          font: 700 var(--fs-sm) / 1.6 var(--ff-sans);
+          text-transform: uppercase;
+          letter-spacing: 0.08em;
+          padding: 0.75rem 2rem;
+          border-radius: 1.5rem 0 1.5rem 0;
+        }
+
+        &::before {
+          content: "";
+          position: absolute;
+          background: linear-gradient(
+            90deg,
+            var(--brand-color-secondary) 0%,
+            var(--brand-color-primary) 100%
+          );
+          inset: 0;
+          border-radius: 1.5rem;
+          z-index: -1;
+        }
+      }
+      padding: 2px;
+    }
+  }
+
+  & h3 {
+    margin-top: 0;
+  }
+
+  @media (width >= 80em) {
+    --fs-price: 2.5rem;
+
+    & header {
+      max-width: 50rem;
+      margin-inline: auto;
+    }
+
+    .btn-md {
+      font-size: var(--fs-base);
+      padding: 0.75rem 1.5rem;
+    }
+
+    & .premium {
+      & .card {
+        padding-bottom: 6rem;
+      }
+    }
+
+    & .card:nth-child(3) .separator {
+      margin-block: 1.5rem;
+    }
+  }
+}

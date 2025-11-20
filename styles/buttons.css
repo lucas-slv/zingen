@@ -52,7 +52,7 @@
     position: absolute;
     background: var(--bg-color);
     border-radius: inherit;
-    inset: 1.5px;
+    inset: 1px;
   }
 }
 
